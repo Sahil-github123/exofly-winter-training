@@ -10,7 +10,7 @@ It runs from **Tue 8 Dec 2026** to the **final submission on Mon 4 Jan 2027**, w
 2. Everyone: [Week 1 foundation](01-week1-foundation.md) (8 to 14 Dec).
 3. From Week 2, follow your track:
    - [Track A: Propulsion & Avionics](02-track-a-propulsion-avionics.md) (Sughosh, Saharsh)
-   - [Track B: Controls & Perception](03-track-b-controls-perception.md) (Samith and the controls members)
+   - [Track B: Controls & Perception](03-track-b-controls-perception.md) (Samith, covering both perception and controls)
 4. Tick things off in [CHECKLIST.md](CHECKLIST.md).
 5. Finished early? See [Stretch reading](04-stretch-reading.md).
 
@@ -46,7 +46,7 @@ Most of you are in second year, and much of this will be new. That is expected. 
 
 - **One step a day.** Each row in the week tables is 1 to 3 days of work, with a "done when" test so you know when to move on.
 - **Stuck for 45 minutes? Ask.** Open a GitHub issue in this repo, or post in the team group, with the exact command, the full error text and what you already tried. Fixing setup errors together is normal, not a failure.
-- **Work in pairs where you can.** Sughosh and Saharsh already share the simulator setup. Perception and controls members should compare notes at least twice a week.
+- **Work in pairs where you can.** Sughosh and Saharsh already share the simulator setup. Samith covers all of Track B alone, so he should ask early rather than lose a day to one error.
 - **Show something every Monday.** Mondays 14 Dec, 21 Dec, 28 Dec and 4 Jan end each week. Push a short screen recording link or a notebook link to your folder in `submissions/`.
 - **Stay on schedule.** The NIDAR finals are in January and ICUAS code is due 28 Feb, so the drones need flight testing soon after the break. Every row is there because a competition needs it.
 
@@ -59,7 +59,7 @@ Most of you are in second year, and much of this will be new. That is expected. 
 | Hard rules | One operator, one GCS, no internet; RTH, comm-loss, low-battery, geofence and abort failsafes on every drone; -50 per manual input | Phase 1 in simulation (ROS 2, Ubuntu 22.04, LASER UAV System); forward camera only; all gates are one colour with no markers |
 | Next dates | Final mission in January 2027 | Registration 15 Jan 2027; Phase 1 code due 28 Feb 2027 |
 
-Competition facts come from the NIDAR 2026-27 Rulebook v2.2 and the ICUAS 2027 Rulebook v1.0. Ask a senior for the PDFs.
+Competition facts come from the [NIDAR 2026-27 Rulebook v2.2](rulebooks/NIDAR-2026-27-Rulebook-v2.2.pdf), the [NIDAR RescueSwarm problem brief](rulebooks/NIDAR-RescueSwarm-Problem-Brief.pdf) and the [ICUAS 2027 Rulebook v1.0](rulebooks/ICUAS-2027-Rulebook-v1.0.pdf). Rules can change, so check the official versions before you rely on a detail.
 
 ## Repo layout
 
@@ -71,6 +71,7 @@ CHECKLIST.md                       everything due, by date
 02-track-a-propulsion-avionics.md  Track A, 15 Dec to 4 Jan
 03-track-b-controls-perception.md  Track B, 15 Dec to 4 Jan
 04-stretch-reading.md              optional, after your deliverables
+rulebooks/                         NIDAR and ICUAS rulebook PDFs
 starter/                           small starter scripts for the coding steps
 submissions/                       one folder per person
 winter-tasks/main_exofly.tex       the winter task sheet from the meeting

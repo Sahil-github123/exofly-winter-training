@@ -1,8 +1,8 @@
 # Track B: Controls & Perception
 
-**Who:** Samith and the controls members
+**Who:** Samith, covering both perception and controls
 
-Track B ends the break with two things NIDAR scores directly: a trained person detector, and code that turns a detection into a GPS position. Controls members also leave with a search-pattern script for two drones.
+Track B ends the break with two things NIDAR scores directly: a trained person detector, and code that turns a detection into a GPS position. Samith covers both halves, so he also leaves with a search-pattern script for two drones.
 
 ## Week 2 (Tue 15 to Mon 21 Dec): learning how models and controllers work
 

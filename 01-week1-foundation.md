@@ -15,7 +15,7 @@ By Monday 14 December everyone should be able to fly a simulated ArduPilot copte
 
 In SITL, take off to 20 m in GUIDED, upload a 4-waypoint mission, fly it in AUTO, then RTL. Save a screen recording and put the link in your `submissions/<your-name>/README.md`.
 
-If Ubuntu won't install in time, ArduPilot also documents [SITL on Windows using WSL](https://ardupilot.org/dev/docs/sitl-on-windows-wsl.html). Track A still needs native Ubuntu 22.04 for ICUAS by Week 2.
+If Ubuntu won't install in time, ArduPilot also documents [SITL on Windows using WSL](https://ardupilot.org/dev/docs/sitl-on-windows-wsl.html). The ICUAS simulator is specified for Ubuntu 22.04, so Track A needs it by Week 2.
 
 ### Useful MAVProxy commands for the check
 

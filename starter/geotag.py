@@ -50,7 +50,7 @@ def pixel_to_latlon(u, v, image_w, image_h, drone_lat, drone_lon,
 
 
 def _test():
-    lat, lon = 19.1334, 72.9133   # IIT Bombay, for testing
+    lat, lon = 19.1334, 72.9133   # any test location
     w, h = 1920, 1080
 
     # 1. The centre pixel is directly below the drone.

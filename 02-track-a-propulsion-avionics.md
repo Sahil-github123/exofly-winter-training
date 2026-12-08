@@ -19,7 +19,7 @@ Track A gets the ICUAS simulator running by the check-in, then learns what keeps
 | Days | Step | Resource | Done when |
 | --- | --- | --- | --- |
 | Tue 22 to Wed 23 | Tour the simulator: packages, launch files, the topics that carry camera and pose, and how the drone is commanded | The simulator's code, with `ros2 topic list` and `rqt_graph` | You can draw a one-page diagram of what talks to what |
-| Thu 24 | Saharsh: list what the ICUAS simulation stage asks for. Sughosh: try sending the drone one position command. | ICUAS 2027 rulebook PDF; simulator code | A one-page summary, and a recording of the drone moving on your command |
+| Thu 24 | Saharsh: list what the ICUAS simulation stage asks for. Sughosh: try sending the drone one position command. | [ICUAS 2027 rulebook](rulebooks/ICUAS-2027-Rulebook-v1.0.pdf); simulator code | A one-page summary, and a recording of the drone moving on your command |
 | Fri 25 to Sat 26 | Failsafes in ArduPilot. NIDAR rule 8.19 requires RTH, comm-loss, low-battery, geofence and abort on every drone. | [Battery](https://ardupilot.org/copter/docs/failsafe-battery.html), [radio](https://ardupilot.org/copter/docs/radio-failsafe.html) and [GCS](https://ardupilot.org/copter/docs/gcs-failsafe.html) failsafe pages, tried in SITL | Each failsafe triggers in SITL and the copter does what you expected |
 | Sun 27 to Mon 28 | How a drone estimates where it is | [kalmanfilter.net](https://kalmanfilter.net/), the alpha-beta and one-dimensional Kalman filter chapters, worked by hand | You can explain predict, measure and update with the chapter's example |
 
