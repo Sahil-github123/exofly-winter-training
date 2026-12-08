@@ -1,7 +1,7 @@
 # Saharsh: winter log
 
 **Track:** A (Propulsion & Avionics) / B (Controls & Perception)
-**Winter task:** <copy your task title from winter-tasks/main_exofly.tex>
+**Winter task:** <copy your task title from winter-tasks.pdf>
 
 ## Week 1 (8 to 14 Dec)
 

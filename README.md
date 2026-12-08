@@ -14,7 +14,7 @@ It runs from **Tue 8 Dec 2026** to the **final submission on Mon 4 Jan 2027**, w
 4. Tick things off in [CHECKLIST.md](CHECKLIST.md).
 5. Finished early? See [Stretch reading](04-stretch-reading.md).
 
-Your individual winter task is in [winter-tasks/main_exofly.tex](winter-tasks/main_exofly.tex). This guide is the learning path that gets you there.
+Your individual winter task is in [winter-tasks.pdf](winter-tasks.pdf). This guide is the learning path that gets you there.
 
 ## The plan at a glance
 
@@ -74,5 +74,5 @@ CHECKLIST.md                       everything due, by date
 rulebooks/                         NIDAR and ICUAS rulebook PDFs
 starter/                           small starter scripts for the coding steps
 submissions/                       one folder per person
-winter-tasks/main_exofly.tex       the winter task sheet from the meeting
+winter-tasks.pdf                   the winter task sheet from the meeting
 ```
