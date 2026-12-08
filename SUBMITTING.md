@@ -19,7 +19,7 @@ Do not commit large files. Put screen recordings, datasets and trained weights (
 1. Work on a branch named after you: `git checkout -b <your-name>`.
 2. Commit small and often, with messages that say what changed.
 3. Every Monday, open a pull request to `main` titled `<your-name>: week N`. Say what you finished and what blocked you.
-4. A senior reviews and merges it.
+4. Only the repo owner can approve, so wait for that approval before your pull request is merged. Seniors may still leave review comments.
 
 ## Asking for help
 
