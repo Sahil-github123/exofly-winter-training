@@ -6,13 +6,14 @@ It runs from **Tue 8 Dec 2026** to the **final submission on Mon 4 Jan 2027**, w
 
 ## Start here
 
-1. Read this page, then [How to submit your work](SUBMITTING.md).
-2. Everyone: [Week 1 foundation](01-week1-foundation.md) (8 to 14 Dec).
-3. From Week 2, follow your track:
+1. New to Ubuntu, the terminal or Git? Do [Getting started](00-getting-started.md) first.
+2. Read this page, then [How to submit your work](SUBMITTING.md).
+3. Everyone: [Week 1 foundation](01-week1-foundation.md) (8 to 14 Dec).
+4. From Week 2, follow your track:
    - [Track A: Propulsion & Avionics](02-track-a-propulsion-avionics.md) (Sughosh, Saharsh)
    - [Track B: Controls & Perception](03-track-b-controls-perception.md) (Samith, covering both perception and controls)
-4. Tick things off in [CHECKLIST.md](CHECKLIST.md).
-5. Finished early? See [Stretch reading](04-stretch-reading.md).
+5. Tick things off in [CHECKLIST.md](CHECKLIST.md).
+6. Finished early? See [Stretch reading](04-stretch-reading.md).
 
 Your individual winter task is in [winter-tasks.pdf](winter-tasks.pdf). This guide is the learning path that gets you there.
 
@@ -67,6 +68,7 @@ Competition facts come from the [NIDAR 2026-27 Rulebook v2.2](rulebooks/NIDAR-20
 README.md                          this page
 SUBMITTING.md                      how to hand in weekly work
 CHECKLIST.md                       everything due, by date
+00-getting-started.md              Ubuntu, terminal, Git and ROS 2 for beginners
 01-week1-foundation.md             everyone, 8 to 14 Dec
 02-track-a-propulsion-avionics.md  Track A, 15 Dec to 4 Jan
 03-track-b-controls-perception.md  Track B, 15 Dec to 4 Jan

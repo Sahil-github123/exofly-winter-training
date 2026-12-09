@@ -4,8 +4,8 @@ By Monday 14 December everyone should be able to fly a simulated ArduPilot copte
 
 | Day | Step | Resource | Done when |
 | --- | --- | --- | --- |
-| Tue 8 to Wed 9 | Install Ubuntu 22.04 (dual boot) and learn the terminal | [MIT Missing Semester](https://missing.csail.mit.edu/), lecture 1 on the shell | You can move between folders, create files and run a small script |
-| Thu 10 | Learn Git | Missing Semester, the Git lecture | Your notes for this break are in your own GitHub repo, or your folder in `submissions/` |
+| Tue 8 to Wed 9 | Install Ubuntu 22.04 (dual boot) and learn the terminal | [Getting started](00-getting-started.md), sections 1 and 2 | You can move between folders, create files and run a small script |
+| Thu 10 | Learn Git and GitHub, and fork this repo | [Getting started](00-getting-started.md), section 3 | You have forked this repo and pushed one commit to your fork |
 | Fri 11 | How a quadcopter flies and what each part does | [Drone Simulation and Control, Parts 1 to 2](https://www.youtube.com/playlist?list=PLn8PRpmsu08oOLBVYYIwwN_nvuyUqEjrj) and [Oscar Liang's beginner guide](https://oscarliang.com/fpv-drone-guide/) for part names | You can explain to a teammate what the flight controller, ESC, motor and GPS each do |
 | Sat 12 | Install ArduPilot's simulator | [Setting up SITL on Linux](https://ardupilot.org/dev/docs/setting-up-sitl-on-linux.html) | `sim_vehicle.py` opens a map and a console |
 | Sun 13 | First simulated flight | [Copter SITL/MAVProxy Tutorial](https://ardupilot.org/dev/docs/copter-sitl-mavproxy-tutorial.html), takeoff and GUIDED sections | The copter takes off, moves and lands on your command |
